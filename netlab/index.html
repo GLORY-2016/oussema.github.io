@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a100f">
+<title>NetLab · Simulateur réseau CCNA | Oussema Nouri</title>
+<meta name="description" content="Simulateur réseau interactif et gratuit pour réviser le CCNA et le BTS. Exercices IPv4, DHCP, ARP et ICMP, terminal et corrections en arabe.">
+<script>try{if(localStorage.getItem('netlab:theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="top"><div class="wrap topinner">
+<button class="brand" data-do="lab"><img src="logo.svg" alt="" width="36" height="36">NetLab</button>
+<nav aria-label="Navigation principale" id="navigation"></nav>
+<div class="tools" id="tools"></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<div id="notices" role="status" aria-live="polite"></div>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

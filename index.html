@@ -207,6 +207,11 @@
              class="rounded-sm border border-line px-5 py-2.5 font-mono text-sm text-ink transition hover:border-amber-dim hover:text-amber">
             contact_me
           </a>
+          <a href="./netlab/"
+             class="inline-flex items-center gap-2 rounded-sm border border-amber-dim px-4 py-2.5 font-mono text-sm font-semibold text-amber transition hover:bg-amber hover:text-bg">
+            <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="3" width="8" height="6" rx="1"/><rect x="2" y="15" width="7" height="6" rx="1"/><rect x="15" y="15" width="7" height="6" rx="1"/><path d="M12 9v3m-6.5 3v-3h13v3"/></svg>
+            run_netlab()
+          </a>
         </div>
       </div>
 
@@ -425,6 +430,27 @@
           <a href="./projects/smartupdate.html"
              class="mt-5 inline-flex items-center gap-1 font-mono text-[13px] text-amber transition group-hover:gap-2">
             view_project →
+          </a>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="group flex flex-col rounded-md border border-line bg-bg p-5 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-amber hover:shadow-[0_8px_30px_-8px_rgba(255,180,84,0.25)]">
+          <div class="flex items-center justify-between">
+            <span class="h-2 w-2 rounded-full bg-green"></span>
+            <span class="font-mono text-[11px] text-ink-faint">log/006</span>
+          </div>
+          <h3 class="mt-4 font-mono text-base font-semibold text-ink">NetLab</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
+            Configure two LANs, follow packets through a router and troubleshoot broken connections.
+            Practice with 12 guided exercises, a simulated terminal and CCNA quizzes in French and Arabic.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2.5">
+            <span class="rounded-sm border border-line bg-bg-panel px-2.5 py-1 font-mono text-[11px] tracking-wide text-ink-muted">--ccna</span>
+            <span class="rounded-sm border border-line bg-bg-panel px-2.5 py-1 font-mono text-[11px] tracking-wide text-ink-muted">--ipv4</span>
+            <span class="rounded-sm border border-line bg-bg-panel px-2.5 py-1 font-mono text-[11px] tracking-wide text-ink-muted">--simulation</span>
+          </div>
+          <a href="./netlab/" class="mt-5 inline-flex items-center gap-1 font-mono text-[13px] text-amber transition hover:underline">
+            launch_netlab()
           </a>
         </article>
 
