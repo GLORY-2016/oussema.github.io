@@ -515,4 +515,5 @@ function quiz(reset=false){
 }
 
 
-show('lab')
+const entryPage=location.hash.slice(1)
+show(['exercises','quiz','memo'].includes(entryPage)?entryPage:'lab')

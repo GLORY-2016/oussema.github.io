@@ -1,19 +1,30 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="fr" data-theme="dark"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NetLab 2.0 | Oussema Nouri</title><meta name="description" content="Interactive network topology builder with simulated packet traces, VLANs, DHCP, DNS and NAT.">
+<title>NetLab Studio | Oussema Nouri</title><meta name="description" content="Interactive network topology builder with simulated packet traces, VLANs, DHCP, DNS and NAT.">
 <link rel="canonical" href="https://oussemanouri.me/netlab/studio/">
-<meta property="og:title" content="NetLab 2.0 | Oussema Nouri"><meta property="og:description" content="Interactive network topology builder with simulated packet traces, VLANs, DHCP, DNS and NAT."><meta property="og:image" content="https://oussemanouri.me/assets/oussema-photo.jpg"><meta property="og:url" content="https://oussemanouri.me/netlab/studio/"><meta name="twitter:card" content="summary">
+<meta property="og:title" content="NetLab Studio | Oussema Nouri"><meta property="og:description" content="Interactive network topology builder with simulated packet traces, VLANs, DHCP, DNS and NAT."><meta property="og:image" content="https://oussemanouri.me/assets/oussema-photo.jpg"><meta property="og:url" content="https://oussemanouri.me/netlab/studio/"><meta name="twitter:card" content="summary">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" content="#0a0e0d"><link rel="stylesheet" href="/ui.css?v=classic2">
-
-</head><body data-page="/netlab/studio/"><a href="#main" class="skip">Skip to content</a>
-<header id="header"><div class="wrap between" dir="ltr"><a href="/" class="logo" dir="ltr"><span class="indicator" aria-hidden="true">●</span> <span>oussema<span class="at">@</span>nouri<span class="prompt">:~$</span></span></a><div class="row"><a class="return" href="/#projects">← <span>back_to_</span>projects</a><select id="lang" aria-label="Language / Langue / اللغة"><option value="en">EN</option><option value="fr">FR</option><option value="ar">ع</option></select></div></div></header><main class="wrap" id="main"><div class="intro"><div class="over">NetLab / 2.0</div><h1>Network studio</h1><p class="lead">Drag devices, configure access VLANs and send a packet. Your topology is saved on this browser.</p></div><p>Enable JavaScript for this interactive lab.</p></main>
-<footer id="footer"><div class="wrap between"><span>© 2026 Oussema Nouri · Tunis, TN</span><div class="row"><a class="" href="https://github.com/GLORY-2016">GitHub ↗</a><a class="" href="https://www.linkedin.com/in/oussema-nouri-b28781406/">LinkedIn ↗</a><a class="" href="https://www.youtube.com/@oussema_nouri">YouTube ↗</a><a class="link" href="mailto:oussemanouri@proton.me">Get in touch</a></div></div></footer><dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
-<script src="/shell.js?v=classic2"></script><script src="/studio.js?v=classic2"></script>
+<meta name="theme-color" content="#0a0e0d">
+<link rel="icon" href="/netlab/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/netlab/style.css">
+<link rel="stylesheet" href="/netlab/studio.css?v=classic2">
+<link rel="stylesheet" href="layout.css?v=3">
+</head>
+<body>
+<a href="#main" class="skip">Aller au simulateur</a>
+<header class="top"><div class="wrap topinner">
+<a class="brand" dir="ltr" href="/netlab/studio/"><span aria-hidden="true" style="color:#4ade80">●</span> <span>NetLab<span style="color:#ffb454">:~$</span></span></a>
+<nav aria-label="Navigation principale" id="navigation"></nav>
+<div class="tools" id="tools"></div>
+</div></header>
+<div class="wrap subnav" dir="ltr"><a href="/#projects">← back_to_projects</a><a href="/netlab/">netlab_classic() →</a></div><main class="wrap" id="main"><noscript>Activez JavaScript pour utiliser NetLab.</noscript></main>
+<div id="notices" role="status" aria-live="polite"></div>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<script type="module" src="/studio.js?v=3"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LS1FVM0YWZ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LS1FVM0YWZ')</script>
 </body></html>
