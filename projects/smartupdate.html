@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>SmartUpdate for Windows — Download v0.2.0 | Oussema Nouri</title>
+<title>SmartUpdate for Windows — Download | Oussema Nouri</title>
 <meta name="description" content="Download SmartUpdate for Windows x64. Find missing drivers, review Windows Update offers and troubleshoot offline. Free software released under the MIT license.">
 <meta name="theme-color" content="#0a0e0d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -115,32 +115,32 @@
     .links { gap: 9px 17px; }
     figcaption { font-size: 11px; }
   }
-</style>
+nav.shell{flex-wrap:wrap;gap:8px}select{font:14px var(--mono);border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px;border-radius:8px}html[dir="rtl"] *{letter-spacing:normal}</style>
 </head>
 <body>
 <header>
   <nav class="shell" aria-label="Portfolio">
     <a class="brand" href="../index.html"><span class="dot" aria-hidden="true">●</span> oussema@nouri<span class="prompt">:~$</span></a>
     <a href="../index.html#projects">← <span class="back-label">back_to_</span>portfolio</a>
-  </nav>
+  <select aria-label="Language / Langue / اللغة" id="language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">ع</option></select></nav>
 </header>
 <main class="shell">
   <section class="hero" aria-labelledby="product">
     <div>
       <div class="kicker">
         <span>project log/005</span>
-        <span class="live">v0.2.0 released</span>
+        <a class="live" data-release="SmartUpdate" href="https://github.com/GLORY-2016/SmartUpdate/releases/latest">Latest release ↗</a>
       </div>
       <h1 id="product">SmartUpdate</h1>
       <p class="lead">Find missing drivers, check device errors and review updates across PC brands. SmartUpdate is free and open source. You choose what to install.</p>
       <div class="actions">
-        <a class="download" href="https://github.com/GLORY-2016/SmartUpdate/releases/download/v0.2.0/SmartUpdate-0.2.0-win-x64.exe" aria-describedby="requirements">
+        <a class="download" href="https://github.com/GLORY-2016/SmartUpdate/releases/latest" aria-describedby="requirements">
           <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
           </svg>
-          Download for Windows
+          Download for Windows ↗
         </a>
-        <a class="notes" href="https://github.com/GLORY-2016/SmartUpdate/releases/tag/v0.2.0">Release notes ↗</a>
+        <a class="notes" href="https://github.com/GLORY-2016/SmartUpdate/releases/latest">Release notes ↗</a>
       </div>
       <p class="requirements" id="requirements">Windows 11 or compatible Windows 10 (build 17763+) · x64</p>
       <p class="small">Unsigned .exe from GitHub Releases. The .NET runtime is included.</p>
@@ -202,7 +202,7 @@
       </div>
     </details>
   </section>
-</main>
+<section class="section"><h2>Scan walkthrough</h2><video style="width:100%;max-width:760px" muted playsinline controls preload="none" poster="/assets/smartupdate-dashboard.png" src="/assets/scan.mp4"></video></section></main><script src="/smart-locale.js"></script><script src="/activity.js"></script>
 <footer>
   <div class="shell foot">
     <span>© 2026 Oussema Nouri</span>
