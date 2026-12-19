@@ -25,7 +25,7 @@ function progress(){
 }
 function draw(){
  const svg=$('board')
- svg.innerHTML=model.wires.map(([a,b])=>{let u=getNode(a),v=getNode(b);return `<line x1="${u.x}" y1="${u.y}" x2="${v.x}" y2="${v.y}" stroke="${u.up&&v.up?'var(--soft)':'var(--gold)'}" stroke-width="2" stroke-dasharray="${u.up&&v.up?'none':'5 5'}"/>`}).join('')+model.nodes.map(n=>`<g data-id="${n.id}" transform="translate(${n.x} ${n.y})" style="cursor:grab;touch-action:none" text-anchor="middle" fill="${n.up?'var(--mint)':'var(--gold)'}"><rect x="-34" y="-29" width="68" height="58" rx="${isRouter(n)?28:10}" fill="var(--up)" stroke="${selected===n.id?'var(--mint)':'var(--line)'}" stroke-width="${selected===n.id?3:1.5}"/><path d="${icons[n.type]}" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23" cy="-19" r="4"/><text y="46" font-size="15" font-weight="700">${n.id}${!n.up?' ↓':''}</text><text y="63" fill="var(--soft)" font-size="14">${host(n)?ipOf(n):isRouter(n)?'802.1Q':'VLAN '+n.v}</text></g>`).join('')
+ svg.innerHTML=model.wires.map(([a,b])=>{let u=getNode(a),v=getNode(b);return `<line x1="${u.x}" y1="${u.y}" x2="${v.x}" y2="${v.y}" stroke="${u.up&&v.up?'var(--soft)':'var(--gold)'}" stroke-width="2" stroke-dasharray="${u.up&&v.up?'none':'5 5'}"/>`}).join('')+model.nodes.map(n=>`<g data-id="${n.id}" transform="translate(${n.x} ${n.y})" style="cursor:grab;touch-action:none" text-anchor="middle" fill="${n.up?'var(--green)':'var(--gold)'}"><rect x="-34" y="-29" width="68" height="58" rx="${isRouter(n)?28:10}" fill="var(--up)" stroke="${selected===n.id?'var(--green)':'var(--line)'}" stroke-width="${selected===n.id?3:1.5}"/><path d="${icons[n.type]}" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23" cy="-19" r="4"/><text y="46" font-size="15" font-weight="700">${n.id}${!n.up?' ↓':''}</text><text y="63" fill="var(--soft)" font-size="14">${host(n)?ipOf(n):isRouter(n)?'802.1Q':'VLAN '+n.v}</text></g>`).join('')
 }
 function message(s){$('activity').textContent=s}
 function render(){
@@ -125,4 +125,3 @@ $('cli').onsubmit=e=>{
  $('cliLog').textContent+=`\n${n.id}# ${s}\n${out}`;$('cliLog').scrollTop=$('cliLog').scrollHeight;$('ios').value=''
 }
 render()
-

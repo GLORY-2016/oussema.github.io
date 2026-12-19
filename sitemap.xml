@@ -1,18 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://oussemanouri.me/</loc></url>
-<url><loc>https://oussemanouri.me/projects/</loc></url>
 <url><loc>https://oussemanouri.me/projects/netsec-forge/</loc></url>
 <url><loc>https://oussemanouri.me/tools/</loc></url>
 <url><loc>https://oussemanouri.me/netlab/studio/</loc></url>
 <url><loc>https://oussemanouri.me/challenges/</loc></url>
 <url><loc>https://oussemanouri.me/homelab/</loc></url>
-<url><loc>https://oussemanouri.me/resume/</loc></url>
 <url><loc>https://oussemanouri.me/certifications/</loc></url>
 <url><loc>https://oussemanouri.me/writeups/</loc></url>
 <url><loc>https://oussemanouri.me/writeups/vlan/</loc></url>
 <url><loc>https://oussemanouri.me/writeups/evidence/</loc></url>
-<url><loc>https://oussemanouri.me/writeups/report/</loc></url>
 <url><loc>https://oussemanouri.me/netlab/</loc></url>
 <url><loc>https://oussemanouri.me/writeups/wps-home-lab-audit.html</loc></url>
 <url><loc>https://oussemanouri.me/projects/smartupdate.html</loc></url>

@@ -6,10 +6,13 @@
 <title>Auditing My Own Wi-Fi: A WPS Case Study — Oussema Nouri</title>
 <meta name="description" content="A home-lab wireless security audit: how an enabled WPS service on my own router led to a working credential, and how I fixed it.">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#eaeff0;font:16px/1.7 "Segoe UI",sans-serif;overflow-wrap:anywhere}
+*{box-sizing:border-box}body{margin:0;color:#eaeff0;font:16px/1.7 Inter,"Segoe UI",sans-serif;overflow-wrap:anywhere}
 nav,main,footer{width:min(90%,820px);margin:auto}nav,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;padding:16px 0}
-header{border-bottom:1px solid #294039;background:#0a0e0d}main{padding:46px 0}footer{padding:22px 0}a{color:#6aefb7;text-decoration:none}a:hover{text-decoration:underline}section{margin-top:40px}h1,h2{line-height:1.24}h1{font-size:clamp(26px,5vw,40px)}p,li{color:#c2cbc8}.font-mono{font:14px/1.6 Consolas,monospace}h1.font-mono,h2.font-mono{font:bold 26px/1.4 Consolas,monospace}.text-amber{color:#ffb454}.text-green{color:#6aefb7}.border{border:1px solid #294039;padding:12px;border-radius:8px;margin:10px 0}.bg-bg-panel{background:#101c19}table{width:100%;border-collapse:collapse}td{padding:10px;border-bottom:1px solid #294039}.inline-flex{display:inline-flex}img,svg{max-width:100%}pre{white-space:pre-wrap}
+header{border-bottom:1px solid #1f2a27;background:#0a0e0d}main{padding:46px 0}footer{padding:22px 0}a{color:#ffb454;text-decoration:none}a:hover{text-decoration:underline}section{margin-top:40px}h1,h2{line-height:1.24}h1{font-size:clamp(26px,5vw,40px)}p,li{color:#c2cbc8}.font-mono{font:14px/1.6 "JetBrains Mono",Consolas,monospace}h1.font-mono,h2.font-mono{font:bold 26px/1.4 "JetBrains Mono",Consolas,monospace}.text-amber{color:#ffb454}.text-green{color:#4ade80}.border{border:1px solid #1f2a27;padding:12px;border-radius:8px;margin:10px 0}.bg-bg-panel{background:#0f1513}table{width:100%;border-collapse:collapse}td{padding:10px;border-bottom:1px solid #1f2a27}.inline-flex{display:inline-flex}img,svg{max-width:100%}pre{white-space:pre-wrap}
 
   html { background-color: #0a0e0d; }
   body {
@@ -29,6 +32,7 @@ header{border-bottom:1px solid #294039;background:#0a0e0d}main{padding:46px 0}fo
     border: 1px dashed #2a3733;
     background: repeating-linear-gradient(135deg, rgba(255,255,255,0.015) 0 10px, transparent 10px 20px);
   }
+nav{width:min(90%,1088px);min-height:66px}nav a{color:#c2cbc8}nav a:first-child{color:#eaeff0;font-weight:600}nav a:hover{color:#ffb454}a.flex{gap:8px}h1.font-mono{font-size:clamp(25px,3vw,38px)}h2.font-mono{font-size:21px}
 </style>
 </head>
 

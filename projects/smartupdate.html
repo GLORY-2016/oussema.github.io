@@ -15,7 +15,7 @@
     color-scheme: dark;
     --bg: #0a0e0d;
     --panel: #0f1513;
-    --line: #26342f;
+    --line: #1f2a27;
     --ink: #eaeff0;
     --muted: #c2cbc8;
     --faint: #98aaa4;
@@ -61,7 +61,7 @@
   .kicker { gap: 11px 18px; font: 12px/1.55 var(--mono); color: var(--faint); }
   .live { display: inline-flex; align-items: center; gap: 8px; }
   .live::before { content: ""; width: 7px; height: 7px; background: currentColor; border-radius: 50%; }
-  h1 { font-size: clamp(38px, 4.6vw, 60px); line-height: 1.15; letter-spacing: -.055em; margin: 18px 0; }
+  h1 { font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; letter-spacing: -.02em; margin: 18px 0; }
   .lead { color: var(--muted); font-size: clamp(16px, 1.5vw, 18px); max-width: 52ch; }
   .actions { margin-top: 28px; gap: 15px 24px; }
   .download {
@@ -115,20 +115,25 @@
     .links { gap: 9px 17px; }
     figcaption { font-size: 11px; }
   }
-nav.shell{flex-wrap:wrap;gap:8px}select{font:14px var(--mono);border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px;border-radius:8px}html[dir="rtl"] *{letter-spacing:normal}</style>
+nav.shell{flex-wrap:wrap;gap:8px}select{font:14px var(--mono);border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px;border-radius:8px}html[dir="rtl"] *{letter-spacing:normal}
+nav.shell{gap:20px;min-height:66px}.brand{margin-right:auto}#language{font:12px var(--mono);border-radius:3px;padding:6px 8px}
+.shell{max-width:1088px}
+@media(max-width:600px){nav.shell{gap:7px}.brand{letter-spacing:-.03em}#language{padding:5px}nav.shell a{font-size:12px}}
+</style>
 </head>
 <body>
 <header>
-  <nav class="shell" aria-label="Portfolio">
-    <a class="brand" href="../index.html"><span class="dot" aria-hidden="true">●</span> oussema@nouri<span class="prompt">:~$</span></a>
-    <a href="../index.html#projects">← <span class="back-label">back_to_</span>portfolio</a>
-  <select aria-label="Language / Langue / اللغة" id="language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">ع</option></select></nav>
+  <nav class="shell" dir="ltr" aria-label="Portfolio">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true">●</span> oussema@nouri<span class="prompt">:~$</span></a>
+    <a href="/#projects">← <span class="back-label">back_to_</span>projects</a>
+    <select aria-label="Language / Langue / اللغة" id="language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">ع</option></select>
+  </nav>
 </header>
 <main class="shell">
   <section class="hero" aria-labelledby="product">
     <div>
       <div class="kicker">
-        <span>project log/005</span>
+        <span>log/005</span>
         <a class="live" data-release="SmartUpdate" href="https://github.com/GLORY-2016/SmartUpdate/releases/latest">Latest release ↗</a>
       </div>
       <h1 id="product">SmartUpdate</h1>
@@ -202,7 +207,7 @@ nav.shell{flex-wrap:wrap;gap:8px}select{font:14px var(--mono);border:1px solid v
       </div>
     </details>
   </section>
-<section class="section"><h2>Scan walkthrough</h2><video style="width:100%;max-width:760px" muted playsinline controls preload="none" poster="/assets/smartupdate-dashboard.png" src="/assets/scan.mp4"></video></section></main><script src="/smart-locale.js"></script><script src="/activity.js"></script>
+<section class="section"><h2>Scan walkthrough</h2><video style="width:100%;max-width:760px" muted playsinline controls preload="none" poster="/assets/smartupdate-dashboard.png" src="/assets/scan.mp4"></video></section></main><script src="/smart-locale.js"></script><script src="/activity.js?v=classic2"></script>
 <footer>
   <div class="shell foot">
     <span>© 2026 Oussema Nouri</span>

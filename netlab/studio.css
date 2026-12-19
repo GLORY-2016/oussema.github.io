@@ -4,7 +4,7 @@
 dialog:has(#cli){width:min(92vw,610px)}
 .shell{margin:15px 0;border-radius:10px;background:#080f11;color:#d8eee6;padding:17px;border:1px solid #273735;font: .92rem/1.65 ui-monospace,Consolas,monospace}
 #output{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:min(32vh,330px);margin:0 0 12px;font:inherit}
-#cli{display:flex;align-items:center;gap:8px;color:#64ebb5}
+#cli{display:flex;align-items:center;gap:8px;color:#4ade80}
 #command{color:#fff;background:transparent;min-width:0;width:100%;padding:6px 1px;border:none;border-bottom:1px solid #39594e;border-radius:0;outline:none}
 #command:focus{border-color:#6ddcb1}
 #cli button{padding:6px 10px;background:#18322a;color:#adf4db}
@@ -27,12 +27,12 @@ dialog:has(#cli){width:min(92vw,610px)}
 .quiz .actions{flex-wrap:wrap}
 .quiz progress{margin-bottom:24px}
 #fields .warning{line-height:1.6}
-:root[data-theme=dark]{color-scheme:dark;--ink:#ebf3f0;--muted:#9aaea8;--line:#253633;--panel:#101b19;--purple:#ffba65;--accent:#ffb454;--soft:#34291e;--green:#5ce2ad;background:#0a100f}
-[data-theme=dark] .top,[data-theme=dark] th,[data-theme=dark] dialog .bar,[data-theme=dark] dialog{background:#0f1917}
+:root[data-theme=dark]{color-scheme:dark;--ink:#eaeff0;--muted:#9aaea8;--line:#1f2a27;--panel:#0f1513;--purple:#ffba65;--accent:#ffb454;--soft:#34291e;--green:#4ade80;background:#0a0e0d}
+[data-theme=dark] .top,[data-theme=dark] th,[data-theme=dark] dialog .bar,[data-theme=dark] dialog{background:#0f1513}
 [data-theme=dark] :is(.brand,h1,h2,h3){color:var(--ink)}
-[data-theme=dark] :is(nav button,.help,.quiet,.square,.arpbutton,.percent,.group,.select svg,.field,.caption span,.row span,.segments button,.lesson [lang=ar],.summary [lang=ar],.topics [lang=ar],.dialogbody [lang=ar],.empty,.empty [lang=ar]){color:#b2c6c0}
+[data-theme=dark] :is(nav button,.help,.quiet,.square,.arpbutton,.percent,.group,.select svg,.field,.caption span,.row span,.segments button,.lesson [lang=ar],.summary [lang=ar],.topics [lang=ar],.dialogbody [lang=ar],.empty,.empty [lang=ar]){color:#c2cbc8}
 [data-theme=dark] nav .active,[data-theme=dark] .segments .active,[data-theme=dark] button:hover:not(:disabled),[data-theme=dark] .lesson button,[data-theme=dark] summary:hover{color:var(--accent)}
-[data-theme=dark] :is(.outline,.arpbutton,.field input,select,.lesson button){background:#152421;border-color:#304541;color:#e1eee9}
+[data-theme=dark] :is(.outline,.arpbutton,.field input,select,.lesson button){background:#141b19;border-color:#304541;color:#e1eee9}
 [data-theme=dark] :is(.outline,.arpbutton,.lesson button):hover{border-color:#b7803b}
 [data-theme=dark] .primary{background:#ffb454;color:#20170a;box-shadow:0 2px 6px #0003}
 [data-theme=dark] button.primary:hover:not(:disabled){background:#ffca80;color:#231708}
@@ -41,20 +41,20 @@ dialog:has(#cli){width:min(92vw,610px)}
 [data-theme=dark] .panel{box-shadow:0 3px 14px #00000017}
 [data-theme=dark] .segments{background:#091310}
 [data-theme=dark] .segments .active{background:#23332f}
-[data-theme=dark] #viewport{background-color:#0b1616;background-image:radial-gradient(circle,#253938 1px,transparent 1.2px)}
+[data-theme=dark] #viewport{background-color:#0a0e0d;background-image:radial-gradient(circle,#253938 1px,transparent 1.2px)}
 [data-theme=dark] #wires circle{stroke:#0b1d19}
 [data-theme=dark] .equipment{filter:drop-shadow(0 5px 5px #0005) saturate(.9)}
 [data-theme=dark] .node.chosen{background:#2b251b;box-shadow:0 0 0 2px #eda74d,0 0 0 6px #faa54315}
 [data-theme=dark] .node:not(.chosen):hover{background:#22332f}
-[data-theme=dark] .vertical .node .caption{background:#0b1616dd}
-[data-theme=dark] :is(.l1,.DHCP){background:#142c42;border-color:#234461;color:#96ccff}
+[data-theme=dark] .vertical .node .caption{background:#0a0e0ddd}
+[data-theme=dark] :is(.l1,.DHCP){background:#19221f;border-color:#304039;color:#c2cbc8}
 [data-theme=dark] :is(.l2,.status.on,.done,.feedback.success,.ARP){background:#0e3329;color:#6be3ba;border-color:#1c5140}
 [data-theme=dark] :is(.row,td,th){border-color:var(--line)}
 [data-theme=dark] :is(.warning,.feedback:not(.success)){background:#382818;color:#fdc585}
 [data-theme=dark] :is(.red,.wrong){color:#ff919a}
-[data-theme=dark] :is(.green,.right){color:#68e9b9}
+[data-theme=dark] :is(.green,.right){color:#4ade80}
 [data-theme=dark] :is(.status:not(.on),.Erreur){background:#411e24;color:#ffadb6}
-[data-theme=dark] :is(.level,.journal h2 .count,.explain,.smallnote,.notice,.current,tr.now){background:#192824;color:#cfdfda}
+[data-theme=dark] :is(.level,.journal h2 .count,.explain,.smallnote,.notice,.current,tr.now){background:#141b19;color:#cfdfda}
 [data-theme=dark] :is(.speed select,.controls select:disabled){background:transparent}
 [data-theme=dark] :is(.field input,select):focus{border-color:var(--accent);box-shadow:0 0 0 3px #ffb45418}
 [data-theme=dark] :is(button,input,select,summary,a):focus-visible{outline-color:var(--accent)}
@@ -80,3 +80,20 @@ dialog:has(#cli){width:min(92vw,610px)}
 
 #prompt{flex:none;white-space:nowrap}
 #command{flex:1;width:auto}
+
+:root{--mono:"JetBrains Mono",Consolas,monospace}
+body{background-image:linear-gradient(rgba(255,255,255,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);background-size:42px 42px;min-height:100vh}
+[data-theme=dark] .top{background:#0a0e0d}
+.subnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:18px 0 2px;font:12px/1.55 var(--mono)}
+.subnav a{color:#c2cbc8;text-decoration:none}.subnav a:last-child,.subnav a:hover{color:#ffb454}
+.brand,h1,h2,h3,.shell,.quick button,nav button{font-family:var(--mono)}
+.topinner .brand{font-size:1rem;font-weight:600;letter-spacing:-.03em;gap:8px}
+nav button{font-size:13px}
+[data-theme=dark] .panel,[data-theme=dark] dialog{border-radius:6px;box-shadow:none}
+[data-theme=dark] :is(button:not(.node),input,select,.shell,.segments,.status,.count,.badge){border-radius:3px}
+[data-theme=dark] .equipment{filter:saturate(.35)}
+[data-theme=dark] .shell{border-color:var(--line);background:#0a0e0d}
+[data-theme=dark] .segments .active{background:var(--panel)}
+@media(max-width:730px){.subnav{font-size:11px}.topinner nav button{font-size:12px}}
+@media(max-width:390px){.topinner nav button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -3,23 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0a100f">
+<meta name="theme-color" content="#0a0e0d">
 <title>NetLab · Simulateur réseau CCNA | Oussema Nouri</title>
 <meta name="description" content="Simulateur réseau interactif et gratuit pour réviser le CCNA et le BTS. Exercices IPv4, DHCP, ARP et ICMP, terminal et corrections en arabe.">
-<script>try{if(localStorage.getItem('netlab:theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="studio.css?v=classic2">
 </head>
 <body>
 <header class="top"><div class="wrap topinner">
-<button class="brand" data-do="lab"><img src="logo.svg" alt="" width="36" height="36">NetLab</button>
+<button class="brand" data-do="lab"><span aria-hidden="true" style="color:#4ade80">●</span> <span>NetLab<span style="color:#ffb454">:~$</span></span></button>
 <nav aria-label="Navigation principale" id="navigation"></nav>
 <div class="tools" id="tools"></div>
 </div></header>
-<div class="wrap" style="padding-top:10px"><a style="color:inherit;text-decoration:underline" href="/netlab/studio/">NetLab 2.0 · Studio EN / FR / عربي →</a></div><main class="wrap" id="main"></main>
+<div class="wrap subnav"><a href="/#projects">← back_to_projects</a><a href="/netlab/studio/">netlab_studio() →</a></div><main class="wrap" id="main"></main>
 <div id="notices" role="status" aria-live="polite"></div>
 <dialog id="modal" aria-labelledby="dialog-title"></dialog>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=classic2"></script>
 </body>
 </html>

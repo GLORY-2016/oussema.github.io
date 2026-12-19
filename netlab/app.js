@@ -34,9 +34,7 @@ document.body.insertAdjacentHTML('afterbegin',defs)
 function navigation(){
   $('navigation').innerHTML=[['lab','topology','Simulateur'],['exercises','exercise','Exercices'],['quiz','quiz','Quiz'],['memo','book','Fiches mémo']].map(([id,icon,title])=>
     `<button data-do="${id}" class="${page===id?'active':''}" ${page===id?'aria-current="page"':''}>${I(icon,19)}${title}${id==='exercises'?`<span class="count">${completed.length}/${lessons.length}</span>`:''}</button>`).join('')
-  const dark=document.documentElement.dataset.theme==='dark'
-  document.querySelector('meta[name="theme-color"]').content=dark?'#0a100f':'#ffffff'
-  $('tools').innerHTML=ico('guide','help','Guide')+ico('theme',dark?'sun':'moon',dark?'Mode clair':'Mode sombre')+'<span class="divider"></span><a class="portfolio" href="../#projects" aria-label="Portfolio de Oussema Nouri">'+I('home',17)+' Portfolio</a>'
+  $('tools').innerHTML=ico('guide','help','Guide')
 }
 function show(p){
   if(playing)pause()
@@ -162,7 +160,7 @@ function wires(){
 function packet(row,t){
   if(!$('packets'))return
   const seen=new Set()
-  const color=({ARP:'#df8514',DHCP:'#1677dc',ICMP:'#6944ed',Erreur:'#e44053'})[row.type]
+  const color=({ARP:'#ffb454',DHCP:'#c2cbc8',ICMP:'#4ade80',Erreur:'#ff919a'})[row.type]
   $('packets').innerHTML=row.paths.map(path=>{
     let seg=Math.min(path.length-2,Math.floor(t*(path.length-1)))
     const key=path[seg]+path[seg+1]
@@ -386,12 +384,6 @@ document.addEventListener('click',e=>{
   if(!b||b.disabled)return
   const [action,arg]=b.dataset.do.split('-')
   switch(action){
-    case 'theme':{
-      const el=document.documentElement
-      el.dataset.theme=el.dataset.theme==='dark'?'light':'dark'
-      try{localStorage.setItem('netlab:theme',el.dataset.theme)}catch{}
-      navigation();break
-    }
     case 'terminal':consoleView();break
     case 'export':exportCSV();break
     case 'replay':close();if(play){playing=true;setStep(0);$('viewport').scrollIntoView({block:'nearest',behavior:'smooth'})}break
