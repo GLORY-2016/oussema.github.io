@@ -38,10 +38,11 @@ const toolsList=[
 ['VLSM',[[ex,block],[t('Host counts','Nombre d’hôtes','عدد الأجهزة'),'50,25,12,2']],(s,h)=>table(['LAN',hosts,'CIDR','Range','Broadcast'],vlsm(s,h))],
 ['IPv6',[['IPv6 (hex)','2001:0db8:0:0:0:0:0:1']],s=>rows(ipv6(s).map((v,i)=>[i?'::':'8 × 16',v]))],
 [t('Binary converter','Conversion binaire','التحويل الثنائي'),[['Base',['10','2','16','8']],[t('Integer','Entier','عدد صحيح'),'192']],(b,s)=>{check(s.length<=128&&new RegExp(`^[${b==='16'?'0-9a-f':'0-'+(b-1)}]+$`,'i').test(s));let n=BigInt(({2:'0b',16:'0x',8:'0o',10:''})[b]+s);return rows([2,8,10,16].map(i=>['Base '+i,n.toString(i)]))}],
-['MAC · OUI',[['MAC / OUI','00:50:56:12:34:56']],async s=>{let m=s.toUpperCase().replace(/[.:\s-]/g,'');check(/^[0-9A-F]{6}([0-9A-F]{6})?$/.test(m));let p=m.slice(0,6),local={'005056':'VMware','00000C':'Cisco','000C29':'VMware','001B63':'Apple','00155D':'Microsoft','080027':'PCS Systemtechnik / VirtualBox','000142':'Cisco'}
+['MAC · OUI',[['MAC / OUI','00:50:56:12:34:56']],async s=>{let m=s.toUpperCase().replace(/[.:\s-]/g,'');check(/^[0-9A-F]{6}([0-9A-F]{6})?$/.test(m));let p=m.slice(0,6)
  if(parseInt(p.slice(0,2),16)&3)return rows([['OUI',p],['MAC',t('Local or group address. No reliable vendor.','Adresse locale ou de groupe.','عنوان محلي أو جماعي. لا يمكن استنتاج المصنّع.')]])
- const vendor=local[p]||(await requestJSON('https://api.maclookup.app/v2/macs/'+p)).company
- return rows([['OUI',p],['Vendor',vendor||'—']])},t('Only the first 6 hex digits may be sent to MACLookup.','Seuls les 6 premiers chiffres hexadécimaux peuvent être envoyés à MACLookup.','قد تُرسل أول ست خانات فقط إلى MACLookup.')],
+ const db=await requestJSON('/assets/oui.json')
+ const key=[9,7,6].filter(n=>m.length>=n).map(n=>m.slice(0,n)).find(k=>Object.hasOwn(db,k))
+ return rows([['OUI',key||p],['Vendor',db[key]||t('Not listed','Non répertorié','غير مسجّل')]])},t('The address stays in your browser. Vendor list from','L’adresse reste dans votre navigateur. Données de','يبقى العنوان في متصفحك. مصدر البيانات')+' <a class="link" href="/assets/oui-license.txt">silverwind/oui-data ↗</a>'],
 ['DNS',[[t('Public domain','Domaine public','نطاق عام'),'example.com'],['Type',['A','AAAA','MX','TXT','NS','CNAME','SOA','CAA']]],async (name,type)=>{
  check(name.length<=253&&name.includes('.')&&name.split('.').every(x=>/^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/i.test(x))&&!/\.(local|internal|lan|home|corp|arpa|\d+)$/i.test(name))
  let r=await requestJSON('https://dns.google/resolve?'+new URLSearchParams({name,type}));return r.Answer?table(['Name','Type','TTL','Data'],r.Answer.map(x=>[x.name,x.type,x.TTL,x.data])):rows([['DNS',({0:'NODATA',2:'SERVFAIL',3:'NXDOMAIN'})[r.Status]||r.Status]])},t('The domain is sent to Google Public DNS. Use public names only.','Le domaine est envoyé à Google Public DNS. Noms publics uniquement.','يُرسل النطاق إلى Google Public DNS. استعمل أسماء عامة فقط.')],
